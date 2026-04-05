@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "odontologia-frontend",
+    "slug": "odontologia-frontend",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-font",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8daaccc7-b7e2-4af8-96d3-75688f88b3c8"
+      }
+    },
+    "owner": "rfusco22",
+    "ios": {
+      "bundleIdentifier": "com.rfusco22.odontologia-frontend",
+      "supportsTablet": true
+    }
+  }
+}
